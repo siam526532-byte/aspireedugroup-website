@@ -14,7 +14,7 @@
     const job = card.querySelector('.leader-role-overlay span')?.textContent.trim() || 'Leadership team';
     const text = card.querySelector('.leader-content p')?.textContent.trim() || '';
     title.textContent = name; role.textContent = job; description.textContent = text;
-    image.src = card.querySelector('.leader-photo img')?.getAttribute('src') || 'images/ceo.jpg';
+    image.src = card.querySelector('.leader-photo img')?.getAttribute('src') || 'images/ceo.webp';
     image.alt = card.querySelector('.leader-photo img')?.getAttribute('alt') || name;
     note.replaceChildren();
     if (card.dataset.leaderPhone && card.dataset.leaderEmail) {
