@@ -5,7 +5,7 @@
       const body = document.body;
       const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const startedAt = performance.now();
-      const minimumShowTime = reduceMotion ? 100 : 920;
+      const minimumShowTime = reduceMotion ? 100 : 700;
       let isLeaving = false;
 
       const dismissLoader = () => {
@@ -21,9 +21,9 @@
         }, remaining);
       };
 
-      if (document.readyState === 'complete') dismissLoader();
-      else window.addEventListener('load', dismissLoader, { once: true });
+      if (document.readyState !== 'loading') dismissLoader();
+      else document.addEventListener('DOMContentLoaded', dismissLoader, { once: true });
 
       /* Do not leave the branded intro blocking the page if a remote asset stalls. */
-      window.setTimeout(dismissLoader, 1800);
+      window.setTimeout(dismissLoader, 1500);
     })();
