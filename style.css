@@ -3920,3 +3920,12 @@ h1, h2, h3 { font-synthesis-weight: none; }
 @media (max-width: 700px) { .dst-guides ul { columns: 1; } }
 
 body.no-loader .brand-loader{display:none!important}
+
+/* Brand page scrollbar (3 Dec 2026) */
+html::-webkit-scrollbar{width:12px;height:12px}
+html::-webkit-scrollbar-track{background:#f1f4f8}
+html::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#1b2b7b,#0a1f3c);border-radius:12px;border:3px solid #f1f4f8;min-height:48px}
+html::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#f1c260,#e0a93a)}
+html::-webkit-scrollbar-thumb:active{background:#e0a93a}
+html::-webkit-scrollbar-corner{background:#f1f4f8}
+@supports not selector(::-webkit-scrollbar){html{scrollbar-color:#0a1f3c #f1f4f8;scrollbar-width:auto}}
